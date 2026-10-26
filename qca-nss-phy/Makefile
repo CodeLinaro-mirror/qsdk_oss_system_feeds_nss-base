@@ -183,11 +183,6 @@ define Build/InstallDev
 	$(CP) -rf $(PKG_BUILD_DIR)/linux_std/mdio_ahb/*h $(STAGING_DIR)/usr/include/qca-nss-phy
 endef
 
-define KernelPackage/qca-nss-phy/install
-	$(INSTALL_DIR) $(1)/etc/init.d
-	$(INSTALL_BIN) ./files/qca-nss-phy.init $(1)/etc/init.d/qca-nss-phy
-endef
-
 $(eval $(call KernelPackage,qca-mdio))
 $(eval $(call KernelPackage,qca8k-cc))
 $(eval $(call KernelPackage,qca8084))
