@@ -52,10 +52,8 @@ This package contains a NSS EIP driver for QCA chipset
 endef
 
 define KernelPackage/qca-nss-eip/install
-	$(INSTALL_DIR) $(1)/usr/include/qca-nss-eip
 	$(INSTALL_DIR) $(1)/usr/bin
 	$(INSTALL_BIN) ./files/eip_dump.sh $(1)/usr/bin/
-	$(CP) $(PKG_BUILD_DIR)/driver/exports/* $(1)/usr/include/qca-nss-eip
 endef
 
 define KernelPackage/qca-nss-eip-crypto
@@ -96,8 +94,6 @@ This package contains a IPsec offload client for EIP driver.
 endef
 
 define KernelPackage/qca-nss-eip-ipsec/install
-	$(INSTALL_DIR) $(1)/usr/include/qca-nss-eip
-	$(CP) $(PKG_BUILD_DIR)/clients/exports/eip_ipsec.h $(1)/usr/include/qca-nss-eip
 	$(INSTALL_DIR) $(1)/etc/init.d
 	$(INSTALL_BIN) ./files/qca-nss-ipsec $(1)/etc/init.d/qca-nss-ipsec
 endef
