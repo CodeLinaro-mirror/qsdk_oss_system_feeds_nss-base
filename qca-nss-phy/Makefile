@@ -75,7 +75,7 @@ endef
 
 define KernelPackage/qcom-lnx-phy/Description
 This package contains qca81xx, qce1204 linux phy driver, it will be upstream PHY driver
-of QCA8111 PHY, QCE1204 PHY.
+of QCA8111 PHY, QCE1204 PHY, QEP11XXX PHY.
 endef
 
 define KernelPackage/qca8084
@@ -153,7 +153,7 @@ endif
 endif
 
 SUPPORTED_PHYS = CONFIG_NSSPHY_QCA808X CONFIG_NSSPHY_QCA81XX CONFIG_NSSPHY_QCA803X \
-		 CONFIG_NSSPHY_QCE1204
+		 CONFIG_NSSPHY_QCE1204 CONFIG_NSSPHY_QEP11XXX
 
 ifneq (, $(findstring $(CONFIG_TARGET_BOARD), "ipq95xx" "ipq52xx" "ipq96xx"))
     SUPPORTED_PHYS+=CONFIG_NSSPHY_QCA807X
