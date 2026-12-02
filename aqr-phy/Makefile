@@ -5,7 +5,7 @@ PKG_NAME:=aqr-phy
 PKG_LICENSE:=GPL-2.0
 PKG_RELEASE:=1
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL:=https://github.com/Aquantia/linux-aqr-phy-only.git
+PKG_SOURCE_URL:=https://git.codelinaro.org/clo/qsdk/linux-aqr-phy-only
 PKG_SOURCE_VERSION:=bb019b0532f3b4f4b3db42415d83a4912a18b7c6
 PKG_SOURCE_SUBMODULES:=skip
 
